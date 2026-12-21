@@ -1,0 +1,33 @@
+{
+ "n": 3331,
+ "name": "Triangles Pattern Finder",
+ "function": "spots the pattern in triangles from three values and predicts a later term",
+ "palette": "#f97316",
+ "layout": "grid",
+ "port": 33310,
+ "defaults": [
+  3.0,
+  4.732,
+  8.196,
+  12.0
+ ],
+ "result": [
+  117.31,
+  1.73,
+  1.73,
+  2.6
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 L106 98 H14Z\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"8\"/></svg>"
+}
